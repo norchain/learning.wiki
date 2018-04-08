@@ -1,0 +1,4 @@
+## Setup Private Chain
+Follow the official instruction as [HERE](https://github.com/ethereum/go-ethereum#operating-a-private-network). And 
+1. If it complains "_Fatal: Unable to attach to remote geth: dial unix /Users/danielpan/Library/Ethereum/geth.ipc: connect: connection refused_" when attaching, add chain data path as the parameter. "geth attach --datadir {path/to/data}"
+2. 
