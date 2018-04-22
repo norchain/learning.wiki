@@ -12,4 +12,8 @@
 
 
 ### Common console operations
-1. Generate new account: 
+1. Generate new account: `personal.newAccount()`
+2. Check accounts: `eth.accounts`
+3. Check main account: `eth.coinbase`
+4. Mine: `miner.start() miner.stop()`
+5. Check Balance: `web3.fromWei(eth.getBalance(eth.coinbase), "ether")`
