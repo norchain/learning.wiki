@@ -1,0 +1,15 @@
+1. Recompile geth with bootnode. (Could be another way to assign the bootnode by CLI. But not sure yet)
+
+
+### How to join the private chain
+1. Get the recompiled geth, put it to `my_path`.
+2. Paste the `genesis.json` provided by the chain generator to `my_path`
+3. mkdir `my_path/chaindata`
+4. Go to `my_path`, run `./geth --datadir ./chaindata init ./genesis.json`
+5. Run `./geth --datadir ./chaindata/ --networkid {chainId in genesis.json} console`
+6. Wait for the node to connect with other nodes. Be patient, it can take more than 10min.
+
+
+
+### Common console operations
+1. Generate new account: 
