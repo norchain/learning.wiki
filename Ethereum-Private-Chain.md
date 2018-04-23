@@ -8,7 +8,7 @@
 4. Go to `my_path`, run `./geth --datadir ./chaindata init ./genesis.json`
 5. Run `./geth --datadir ./chaindata/ --networkid {chainId in genesis.json} console`
 6. Wait for the node to connect with other nodes. Be patient, it can take more than 10min.
-7. If you want a new console window without logs, launch a new terminal, cd the same path, then `geth attch ipc:chaindata/geth.ipc`
+7. If you want a new console window without logs, launch a new terminal, cd the same path, then `geth attach ipc:chaindata/geth.ipc`
 
 
 ### Common console operations
