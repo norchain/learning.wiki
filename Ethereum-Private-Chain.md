@@ -1,3 +1,6 @@
+### Setup Private Chain
+Follow the official instruction as [HERE](https://github.com/ethereum/go-ethereum#operating-a-private-network). 
+This [VIDEO](https://www.youtube.com/watch?v=1sskorISHic) is also a good reference.
 1. Recompile geth with bootnode. (Could be another way to assign the bootnode by CLI. But not sure yet)
 
 
@@ -12,8 +15,11 @@
 
 
 ### Common console operations
-1. Generate new account: `personal.newAccount()`
+1. Generate new account: `personal.newAccount()`. **Create new account**: `geth account new`. More methods see [HERE](https://ethereum.gitbooks.io/frontier-guide/content/creating_accounts.html)
 2. Check accounts: `eth.accounts`
 3. Check main account: `eth.coinbase`
 4. Mine: `miner.start() miner.stop()`
 5. Check Balance: `web3.fromWei(eth.getBalance(eth.coinbase), "ether")`. Not considering decimal, can simply use `eth.getBalance({account})`
+
+### Other operations
+- **Stop geth in terminal**: the best way is to open another terminal, then run `killall -HUP geth`
