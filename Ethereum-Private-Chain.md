@@ -1,6 +1,8 @@
 ### Setup Private Chain
+Follow this [Tutorial](https://medium.com/cybermiles/running-a-quick-ethereum-private-network-for-experimentation-and-testing-6b1c23605bce)
 Follow the official instruction as [HERE](https://github.com/ethereum/go-ethereum#operating-a-private-network). 
 This [VIDEO](https://www.youtube.com/watch?v=1sskorISHic) is also a good reference.
+
 1. Recompile geth with bootnode. (Could be another way to assign the bootnode by CLI. But not sure yet)
 
 
