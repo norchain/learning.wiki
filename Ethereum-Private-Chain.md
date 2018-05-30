@@ -1,7 +1,5 @@
 ### Setup Private Chain
 Follow this [Tutorial](https://medium.com/cybermiles/running-a-quick-ethereum-private-network-for-experimentation-and-testing-6b1c23605bce)
-Follow the official instruction as [HERE](https://github.com/ethereum/go-ethereum#operating-a-private-network). 
-This [VIDEO](https://www.youtube.com/watch?v=1sskorISHic) is also a good reference.
 
 1. Recompile geth with bootnode. (Could be another way to assign the bootnode by CLI. But not sure yet)
 
@@ -22,6 +20,9 @@ This [VIDEO](https://www.youtube.com/watch?v=1sskorISHic) is also a good referen
 3. Check main account: `eth.coinbase`
 4. Mine: `miner.start() miner.stop()`
 5. Check Balance: `web3.fromWei(eth.getBalance(eth.coinbase), "ether")`. Not considering decimal, can simply use `eth.getBalance({account})`
+
+### Smart Contract
+- De
 
 ### Other operations
 - **Stop geth in terminal**: the best way is to open another terminal, then run `killall -HUP geth`
